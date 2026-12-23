@@ -2,6 +2,12 @@
 
 All notable changes to `dcplibrary/requests` are documented here.
 
+## [5.1.1](https://github.com/dcplibrary/requests/compare/v5.1.0...v5.1.1) (2026-12-23)
+
+### Bug Fixes
+
+* update language on ILL loans and remove date needed by field ([9ac93a3](https://github.com/dcplibrary/requests/commit/9ac93a336f68ac5c3c29be54d456b3d172839f0f))
+
 ## [5.1.0](https://github.com/dcplibrary/requests/compare/v5.0.1...v5.1.0) (2026-11-17)
 
 ### Features
