@@ -27,7 +27,7 @@ class IllCustomFieldsSeeder extends Seeder
                 'step' => 2,
                 'request_kind' => 'ill',
                 'sort_order' => 2,
-                'active' => true,
+                'active' => false,
                 'required' => false,
                 'include_as_token' => true,
                 'filterable' => false,

@@ -22,6 +22,12 @@
 
     {{-- Step 1: Patron --}}
     @if($step === 1)
+    <div class="mb-6 space-y-3 text-sm text-gray-700">
+        <p>The Library will borrow material we don’t own from other libraries. This is a method of sharing resources among libraries to supplement local collections. Library materials of all types may be requested. Bestsellers, reference books, genealogy books, entire issues of magazines or newspapers, and rare books are generally NOT available.</p>
+        <p>Delivery time cannot be guaranteed. Items may take up to 4 weeks or more to arrive. Loan periods vary based upon materials and the lending library’s standards of borrowing.</p>
+        <p>The DCPL does not charge for postage, but fees charged by the lending library are passed on to you. Indicate the maximum amount you are willing to pay.</p>
+        <p>The person making the request is responsible for the material received and will be billed for replacement cost if the material is lost or damaged.</p>
+    </div>
     <x-requests::patron-step
         title="Your Information"
         :show-notify-by-email="true"
